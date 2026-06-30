@@ -1,0 +1,283 @@
+{
+  "users": {
+    "usr_deepthi": {
+      "tasks": [
+        {
+          "id": "1",
+          "title": "CS101 Final Term Project",
+          "description": "Submit the final React application and the 5-page report detailing structural state diagrams.",
+          "deadline": "2026-06-29T02:46:23.938Z",
+          "estimatedHours": 4,
+          "priority": "high",
+          "status": "pending",
+          "category": "Assignment",
+          "subtasks": [
+            {
+              "id": "s1",
+              "title": "Complete codebase state management",
+              "completed": false
+            },
+            {
+              "id": "s2",
+              "title": "Write system design section in report",
+              "completed": false
+            },
+            {
+              "id": "s3",
+              "title": "Generate presentation slides",
+              "completed": false
+            }
+          ]
+        },
+        {
+          "id": "2",
+          "title": "Monthly Rent & Utility Bill",
+          "description": "Pay the monthly landlord rent and electrical utility bill to avoid late penalties.",
+          "deadline": "2026-06-30T00:46:23.938Z",
+          "estimatedHours": 0.5,
+          "priority": "medium",
+          "status": "pending",
+          "category": "Bill Payment",
+          "subtasks": [
+            {
+              "id": "sb1",
+              "title": "Verify banking balance",
+              "completed": true
+            },
+            {
+              "id": "sb2",
+              "title": "Transfer rent amount via ACH",
+              "completed": false
+            }
+          ]
+        }
+      ],
+      "habits": [
+        {
+          "id": "h1",
+          "title": "Drink water (Hydration reset)",
+          "frequency": "daily",
+          "completedToday": false,
+          "streak": 3,
+          "icon": "Droplet",
+          "purpose": "Stay hydrated during high-focus sprints"
+        },
+        {
+          "id": "h2",
+          "title": "5-minute mindful breathing",
+          "frequency": "daily",
+          "completedToday": false,
+          "streak": 5,
+          "icon": "Wind",
+          "purpose": "Reduce cortisol levels when approaching a deadline"
+        },
+        {
+          "id": "h3",
+          "title": "Inbox Zero Review",
+          "frequency": "daily",
+          "completedToday": false,
+          "streak": 1,
+          "icon": "Mail",
+          "purpose": "Catch last-minute professor schedule changes"
+        }
+      ],
+      "categories": [
+        "Assignment",
+        "Exam Prep",
+        "Project Deliverable",
+        "Admin/Chores",
+        "Meeting",
+        "Health & Wellness",
+        "Bill Payment",
+        "Office Hours"
+      ],
+      "username": "Aarush"
+    },
+    "usr_aarush": {
+      "tasks": [
+        {
+          "id": "1",
+          "title": "CS101 Final Term Project",
+          "description": "Submit the final React application and the 5-page report detailing structural state diagrams.",
+          "deadline": "2026-06-29T02:46:23.938Z",
+          "estimatedHours": 4,
+          "priority": "high",
+          "status": "pending",
+          "category": "Assignment",
+          "subtasks": [
+            {
+              "id": "s1",
+              "title": "Complete codebase state management",
+              "completed": false
+            },
+            {
+              "id": "s2",
+              "title": "Write system design section in report",
+              "completed": false
+            },
+            {
+              "id": "s3",
+              "title": "Generate presentation slides",
+              "completed": false
+            }
+          ]
+        },
+        {
+          "id": "2",
+          "title": "Monthly Rent & Utility Bill",
+          "description": "Pay the monthly landlord rent and electrical utility bill to avoid late penalties.",
+          "deadline": "2026-06-30T00:46:23.938Z",
+          "estimatedHours": 0.5,
+          "priority": "medium",
+          "status": "pending",
+          "category": "Bill Payment",
+          "subtasks": [
+            {
+              "id": "sb1",
+              "title": "Verify banking balance",
+              "completed": true
+            },
+            {
+              "id": "sb2",
+              "title": "Transfer rent amount via ACH",
+              "completed": false
+            }
+          ]
+        }
+      ],
+      "habits": [
+        {
+          "id": "h1",
+          "title": "Drink water (Hydration reset)",
+          "frequency": "daily",
+          "completedToday": false,
+          "streak": 3,
+          "icon": "Droplet",
+          "purpose": "Stay hydrated during high-focus sprints"
+        },
+        {
+          "id": "h2",
+          "title": "5-minute mindful breathing",
+          "frequency": "daily",
+          "completedToday": false,
+          "streak": 5,
+          "icon": "Wind",
+          "purpose": "Reduce cortisol levels when approaching a deadline"
+        },
+        {
+          "id": "h3",
+          "title": "Inbox Zero Review",
+          "frequency": "daily",
+          "completedToday": false,
+          "streak": 1,
+          "icon": "Mail",
+          "purpose": "Catch last-minute professor schedule changes"
+        }
+      ],
+      "categories": [
+        "Assignment",
+        "Exam Prep",
+        "Project Deliverable",
+        "Admin/Chores",
+        "Meeting",
+        "Health & Wellness",
+        "Bill Payment",
+        "Office Hours"
+      ],
+      "username": "Aarush"
+    },
+    "default": {
+      "tasks": [
+        {
+          "id": "1",
+          "title": "CS101 Final Term Project",
+          "description": "Submit the final React application and the 5-page report detailing structural state diagrams.",
+          "deadline": "2026-06-29T02:46:23.938Z",
+          "estimatedHours": 4,
+          "priority": "high",
+          "status": "pending",
+          "category": "Assignment",
+          "subtasks": [
+            {
+              "id": "s1",
+              "title": "Complete codebase state management",
+              "completed": false
+            },
+            {
+              "id": "s2",
+              "title": "Write system design section in report",
+              "completed": false
+            },
+            {
+              "id": "s3",
+              "title": "Generate presentation slides",
+              "completed": false
+            }
+          ]
+        },
+        {
+          "id": "2",
+          "title": "Monthly Rent & Utility Bill",
+          "description": "Pay the monthly landlord rent and electrical utility bill to avoid late penalties.",
+          "deadline": "2026-06-30T00:46:23.938Z",
+          "estimatedHours": 0.5,
+          "priority": "medium",
+          "status": "pending",
+          "category": "Bill Payment",
+          "subtasks": [
+            {
+              "id": "sb1",
+              "title": "Verify banking balance",
+              "completed": true
+            },
+            {
+              "id": "sb2",
+              "title": "Transfer rent amount via ACH",
+              "completed": false
+            }
+          ]
+        }
+      ],
+      "habits": [
+        {
+          "id": "h1",
+          "title": "Drink water (Hydration reset)",
+          "frequency": "daily",
+          "completedToday": false,
+          "streak": 3,
+          "icon": "Droplet",
+          "purpose": "Stay hydrated during high-focus sprints"
+        },
+        {
+          "id": "h2",
+          "title": "5-minute mindful breathing",
+          "frequency": "daily",
+          "completedToday": false,
+          "streak": 5,
+          "icon": "Wind",
+          "purpose": "Reduce cortisol levels when approaching a deadline"
+        },
+        {
+          "id": "h3",
+          "title": "Inbox Zero Review",
+          "frequency": "daily",
+          "completedToday": false,
+          "streak": 1,
+          "icon": "Mail",
+          "purpose": "Catch last-minute professor schedule changes"
+        }
+      ],
+      "categories": [
+        "Assignment",
+        "Exam Prep",
+        "Project Deliverable",
+        "Admin/Chores",
+        "Meeting",
+        "Health & Wellness",
+        "Bill Payment",
+        "Office Hours"
+      ],
+      "username": "Guest"
+    }
+  }
+}
